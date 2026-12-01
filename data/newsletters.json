@@ -1,6 +1,13 @@
 [
   {
     "year": 2026,
+    "month": "December_Zydex_NewsLetter",
+    "monthName": "December Zydex NewsLetter",
+    "title": "Zydex - December 2026",
+    "folder": "issues/2026/December_Zydex_NewsMailer"
+  },
+  {
+    "year": 2026,
     "month": "November_30_News_NewsLetter",
     "monthName": "November 30 Weekly NewsLetter",
     "title": "November 30 Weekly NewsLetter",
