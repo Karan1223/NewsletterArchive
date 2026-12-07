@@ -1,6 +1,13 @@
 [
   {
     "year": 2026,
+    "month": "December_OreToGreenSteel_NewsLetter",
+    "monthName": "December Ore to Green Steel NewsLetter",
+    "title": "December Ore to Green Steel NewsLetter",
+    "folder": "issues/2026/December_OreToGreenSteel_NewsMailer"
+  },
+  {
+    "year": 2026,
     "month": "December_26_eMagazine",
     "monthName": "December 26 eMagazine",
     "title": "December 26 eMagazine",
