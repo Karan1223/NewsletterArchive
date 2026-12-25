@@ -1,6 +1,13 @@
 [
   {
     "year": 2026,
+    "month": "December_Microtex_NewsLetter",
+    "monthName": "December Microtex NewsLetter",
+    "title": "Microtex - December 2026",
+    "folder": "issues/2026/December_Microtex_NewsMailer"
+  },
+  {
+    "year": 2026,
     "month": "December_BTLEPC_NewsLetter",
     "monthName": "December BTLEPC NewsLetter",
     "title": "BTLEPC - December 2026",
