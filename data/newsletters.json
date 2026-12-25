@@ -1,6 +1,13 @@
 [
   {
     "year": 2026,
+    "month": "December_BTLEPC_NewsLetter",
+    "monthName": "December BTLEPC NewsLetter",
+    "title": "BTLEPC - December 2026",
+    "folder": "issues/2026/December_BTLEPC_NewsMailer"
+  },
+  {
+    "year": 2026,
     "month": "December_Speedcraft_NewsLetter",
     "monthName": "December Speedcraft NewsLetter",
     "title": "Speedcrafts Pvt. Ltd. - December 2026",
